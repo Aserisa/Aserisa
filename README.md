@@ -22,7 +22,7 @@
       🦭 Boundaries
           </summary>
     <div align="left" style="margin-top: 15px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6;">
-      <p>• Don't discuss adult topics with me.</p>
+      <p>• Don't discuss adult topics with me/get me involved in your conflicts.</p>
       <p>• Please don't kiss me unless you're a close friend.</p>
       <p>• Don't immediately ask for real life information, I have to get to know you.</p>
       <p>• For C+H ASK first!</p>
