@@ -88,6 +88,5 @@
 </div>
 
 ✃┈┈┈┈┈┈┈┈┈┈┈┈𝙏𝙃𝘼𝙉𝙆 𝙔𝙊𝙐 𝙁𝙊𝙍 𝙍𝙀𝘼𝘿𝙄𝙉𝙂... ྐ❤︎ 
-<p align="center">
-  <img src="PASTE_THE_COPIED_LINK_HERE" width="180" />
-</p>
+<img width="186" height="151" alt="1000003300" src="https://github.com/user-attachments/assets/749bbd70-366a-4335-973e-7bff37cabe6e" />
+
