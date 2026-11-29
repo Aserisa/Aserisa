@@ -88,5 +88,5 @@
 </div>
 
 ✃┈┈┈┈┈┈┈┈┈┈┈┈𝙏𝙃𝘼𝙉𝙆 𝙔𝙊𝙐 𝙁𝙊𝙍 𝙍𝙀𝘼𝘿𝙄𝙉𝙂... ྐ❤︎ 
-<img width="186" height="151" alt="1000003300" src="https://github.com/user-attachments/assets/749bbd70-366a-4335-973e-7bff37cabe6e" />
+<img width="500" height="235" alt="1000003304" src="https://github.com/user-attachments/assets/138549cd-3d7d-4358-b32c-5b09b02bde0f" />
 
