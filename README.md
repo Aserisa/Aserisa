@@ -12,7 +12,7 @@
       <p>• If you're trying to start a conversation with me while I'm hanging out with someone else, whisper please! Or else i might not notice your text.</p>
       <p>• I'm removing you from friends if I havent seen you for 30+ days. (sorry)</p>
       <p>• If you try to add me before even talking to me, I'm going to ignore your request.</p>
-      <p>• You're getting a permanent ban if you annoy me (unless you're a close friend)</p>
+      <p>• You're getting a permanent ban at some point if you pmo (unless you're a close friend)</p>
     </div>
   </details>
 
