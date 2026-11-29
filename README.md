@@ -89,5 +89,5 @@
 
 ✃┈┈┈┈┈┈┈┈┈┈┈┈𝙏𝙃𝘼𝙉𝙆 𝙔𝙊𝙐 𝙁𝙊𝙍 𝙍𝙀𝘼𝘿𝙄𝙉𝙂... ྐ❤︎ 
 <p align="center">
-  <img src="PASTE_YOUR_GITHUB_IMAGE_LINK_HERE" width="180" />
+  <img src="PASTE_THE_COPIED_LINK_HERE" width="180" />
 </p>
