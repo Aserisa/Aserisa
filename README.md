@@ -53,13 +53,13 @@
     <div align="left" style="margin-top: 15px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6;">
       <p>• *A:TLA</p>
       <p>• GoRiLLaZ</p>
-      <p>• Class of '09</p>
+      <p>• Hunger Games</p>
       <p>• *MHA</p>
       <p>• *Danganronpa</p>
       <p>• *𝐃Ǝ⊲⊢𝐇 𝐍𝐎⊢𝐄</p>
-      <p>• Saiki K.</p>
-      <p>• Ongezellig</p>
-      <p>• CRP⦻</p>
+      <p>• Creepypasta</p>
+      <p>• EAH</p>
+      <p>• MLP:Friendship is Magic</p>
       <p style="margin-top: 15px; font-weight: bold; color: #D32F2F;">*DO NOT GIVE SPOILERS FROM THESE FRANCHISES⚠️</p>
     </div>
   </details>
@@ -74,24 +74,14 @@
       <p>• The Offspring</p>
       <p>• Tame Impala</p>
       <p>• ATARASHII GAKKO!</p>
-      <p>• The Living Tombstone</p>
-      <p>• Phantom Siita</p>
-      <p>• Alex G</p>
-      <p>• No Doubt</p>
-      <p>• blink-182</p>
-      <p>• Oingo Boingo</p>
+      <p>• And One</p>
       <p>• Creed</p>
-      <p>• Flyleaf</p>
-      <p>• Radiohead</p>
       <p>• Machine Girl (no it's not knockoff TV Girl)</p>
       <p>• My Chemical Romance</p>
       <p>• Nirvana</p>
-      <p>• Roar</p>
-      <p>• MARINA</p>
       <p>• Pierce the Veil</p>
-      <p>• Jack Stauber/Jack Stauber's Micropop</p>
       <p>• Mitski</p>
-      <p style="margin-top: 15px; font-style: italic; color: #555555;">PS: I lowkey listen to everything but these are my favorites! 𝄞</p>
+      <p style="margin-top: 15px; font-style: italic; color: #555555;">PS: I lwk listen to everything but these are my favs! 𝄞</p>
     </div>
   </details>
 
