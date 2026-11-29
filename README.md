@@ -58,7 +58,7 @@
       <p>• *MHA</p>
       <p>• *Danganronpa</p>
       <p>• *𝐃Ǝ⊲⊢𝐇 𝐍𝐎⊢𝐄</p>
-      <p>• Creepypasta</p>
+      <p>• Nana</p>
       <p>• MLP:Friendship is Magic</p>
       <p style="margin-top: 15px; font-weight: bold; color: #D32F2F;">*DO NOT GIVE SPOILERS FROM THESE FRANCHISES⚠️</p>
     </div>
