@@ -37,10 +37,11 @@
     <div align="left" style="margin-top: 15px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6;">
       <p>• Supporter of Copy Town</p>
       <p>• Bully/Cyberbully</p>
-      <p>• Homophobe</p>
+      <p>• Homophobe/Heterophobe</p>
       <p>• Racist</p>
       <p>• PDF File/Supporter of PDF Files</p>
       <p>• Zoophile</p>
+      <p>• Misogynist/Misandrist (though i'll TRY to understand if it's due to any trauma)</p>
       <p>• Proshipper/Darkshipper (that is NOT trying to change)</p>
     </div>
   </details>
