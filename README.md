@@ -86,10 +86,10 @@
   </details>
 
 </div>
-      ⚠️ Skin Theft and Exploit Notice
+      💿 Music Taste
           </summary>
     <div align="left" style="margin-top: 15px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6;">
-      <p>• All of my Pony Town Character (+Cosplay) designs are original. Using third-party scripts or exploits to copy my skins will get your account banned when I report you (Even if you block/hide me before I take screenshots). Pony Town Support tracks server logs, party history, and character creation timestamps directly through my own account ID.</p>
+      <p>• GoRiLLaZ</p>
 ✃┈┈┈┈┈┈┈┈┈┈┈┈𝙏𝙃𝘼𝙉𝙆 𝙔𝙊𝙐 𝙁𝙊𝙍 𝙍𝙀𝘼𝘿𝙄𝙉𝙂... ྐ❤︎ 
 <img width="500" height="235" alt="1000003304" src="https://github.com/user-attachments/assets/138549cd-3d7d-4358-b32c-5b09b02bde0f" />
 
