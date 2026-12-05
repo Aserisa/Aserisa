@@ -88,7 +88,7 @@
 </div>
 
 ✃┈┈┈┈┈┈┈┈┈┈┈┈𝙏𝙃𝘼𝙉𝙆 𝙔𝙊𝙐 𝙁𝙊𝙍 𝙍𝙀𝘼𝘿𝙄𝙉𝙂... ྐ❤︎ 
-<img width="500" height="235" alt="1000003304" src="https://github.com/user-attachments/assets/138549cd-3d7d-4358-b32c-5b09b02bde0f" />
+
 
 ⚠️ 𝗣𝗼𝗻𝘆 𝗧𝗼𝘄𝗻 𝗦𝗸𝗶𝗻 𝗧𝗵𝗲𝗳𝘁 𝗮𝗻𝗱 𝗘𝘅𝗽𝗹𝗼𝗶𝘁 𝗡𝗼𝘁𝗶𝗰𝗲
 All of my Pony Town character (+cosplay) designs are original. Using third-party scripts or exploits to copy my skins will get your account banned when I report you (even if you block/hide me before I take screenshots). Pony Town Support tracks server logs, party history, and character creation timestamps directly through my own account ID.
